@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="&#3621;&#3634;&#3618;&#3648;&#3595;&#3655;&#3609;&#3607;&#3637;&#3656;1"/>
+        <attribute name="authors" value="LENOVO"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2568-10-22 07:26:07 PM"/>
+        <attribute name="created" value="TEVOT1ZPO0RFU0tUT1AtQ0RLUDVIMzsyNTY4LTEwLTIyOzA3OjIxOjE1IFBNOzI4MDI="/>
+        <attribute name="edited" value="TEVOT1ZPO0RFU0tUT1AtQ0RLUDVIMzsyNTY4LTEwLTIyOzA3OjI2OjA3IFBNOzE7MjkxNg=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="num1, num2" type="Real" array="False" size=""/>
+            <declare name="sum1, sum2, sum3, sum4" type="Real" array="False" size=""/>
+            <output expression="&quot;Input num1&quot;" newline="True"/>
+            <input variable="num1"/>
+            <output expression="&quot;Input num2&quot;" newline="True"/>
+            <input variable="num2"/>
+            <assign variable="sum1" expression="num1 + num2"/>
+            <assign variable="sum2" expression="num1 - num2"/>
+            <assign variable="sum3" expression="num1 * num2"/>
+            <assign variable="sum4" expression="num1 / num2"/>
+            <output expression="&quot;num1 + num2 = &quot; &amp; sum1" newline="True"/>
+            <output expression="&quot;num1 - num2 = &quot; &amp; sum2" newline="True"/>
+            <output expression="&quot;num1 * num2 = &quot; &amp; sum3" newline="True"/>
+            <output expression="&quot;num1 / num2 = &quot; &amp; sum4" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

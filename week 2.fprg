@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="week 2"/>
+        <attribute name="authors" value="LENOVO"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2568-10-27 10:09:07 PM"/>
+        <attribute name="created" value="TEVOT1ZPO0RFU0tUT1AtQ0RLUDVIMzsyNTY4LTEwLTI3OzA4OjQ1OjAzIFBNOzI4MTE="/>
+        <attribute name="edited" value="TEVOT1ZPO0RFU0tUT1AtQ0RLUDVIMzsyNTY4LTEwLTI3OzEwOjA5OjA3IFBNOzE7MjkxNg=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="x1, x2, x3" type="Integer" array="False" size=""/>
+            <declare name="y1, y2, y3" type="Real" array="False" size=""/>
+            <assign variable="x1" expression="3/2"/>
+            <assign variable="y1" expression="3/2"/>
+            <output expression="&quot;x1 = 1, y1 = 1&quot;" newline="True"/>
+            <assign variable="x2" expression="3 / 2 + 3 / 2"/>
+            <assign variable="y2" expression="3 / 2 + 3.0 / 2"/>
+            <output expression="&quot;x2 = 2, y2 = 2.5&quot;" newline="True"/>
+            <assign variable="x3" expression="3 / 2 + 3 / 2"/>
+            <assign variable="y3" expression="3.4 / 2 + 3 / 2"/>
+            <output expression="&quot;x3 = 2, y3 = 2&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="&#3621;&#3634;&#3618;&#3648;&#3595;&#3655;&#3609;4"/>
+        <attribute name="authors" value="LENOVO"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2568-10-28 09:51:19 PM"/>
+        <attribute name="created" value="TEVOT1ZPO0RFU0tUT1AtQ0RLUDVIMzsyNTY4LTEwLTI4OzA5OjMwOjA2IFBNOzI4MTA="/>
+        <attribute name="edited" value="TEVOT1ZPO0RFU0tUT1AtQ0RLUDVIMzsyNTY4LTEwLTI4OzA5OjUxOjE5IFBNOzE7MjkyNQ=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="THB, USD, JPY, EUR, GBP, CNY" type="Real" array="False" size=""/>
+            <input variable="THB"/>
+            <assign variable="USD" expression="THB*0.0301"/>
+            <assign variable="JPY" expression="THB*3.3713"/>
+            <assign variable="EUR" expression="THB*0.0256"/>
+            <assign variable="GBP" expression="THB*0.0224"/>
+            <assign variable="CNY" expression="THB*0.1998"/>
+            <output expression="&quot;USD = &quot;&amp;USD" newline="True"/>
+            <output expression="&quot;JPY= &quot;&amp;JPY" newline="True"/>
+            <output expression="&quot;EUR = &quot;&amp;EUR" newline="True"/>
+            <output expression="&quot;GBP = &quot;&amp;GBP" newline="True"/>
+            <output expression="&quot;CNY = &quot;&amp;CNY" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

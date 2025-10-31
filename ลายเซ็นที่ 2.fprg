@@ -1,0 +1,37 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="&#3621;&#3634;&#3618;&#3648;&#3595;&#3655;&#3609;&#3607;&#3637;&#3656; 2"/>
+        <attribute name="authors" value="LENOVO"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2568-10-22 07:20:30 PM"/>
+        <attribute name="created" value="TEVOT1ZPO0RFU0tUT1AtQ0RLUDVIMzsyNTY4LTEwLTIyOzA3OjA2OjI3IFBNOzI4MDg="/>
+        <attribute name="edited" value="TEVOT1ZPO0RFU0tUT1AtQ0RLUDVIMzsyNTY4LTEwLTIyOzA3OjIwOjMwIFBNOzE7MjkwNg=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="name1, name2, name3" type="String" array="False" size=""/>
+            <declare name="year1, year2, year3" type="Integer" array="False" size=""/>
+            <declare name="age1, age2, age3" type="Integer" array="False" size=""/>
+            <output expression="&quot;Input name number1&quot;" newline="True"/>
+            <input variable="name1"/>
+            <output expression="&quot;Input year of birth number1&quot;" newline="True"/>
+            <input variable="year1"/>
+            <output expression="&quot;Input name number2&quot;" newline="True"/>
+            <input variable="name2"/>
+            <output expression="&quot;Input year of birth number2&quot;" newline="True"/>
+            <input variable="year2"/>
+            <output expression="&quot;Input name number3&quot;" newline="True"/>
+            <input variable="name3"/>
+            <output expression="&quot;Input year of birth number3&quot;" newline="True"/>
+            <input variable="year3"/>
+            <assign variable="age1" expression="2568 - year1"/>
+            <assign variable="age2" expression="2568 - year2"/>
+            <assign variable="age3" expression="2568 - year3"/>
+            <output expression="name1 &amp; &quot; is &quot; &amp; age1 &amp; &quot; years old&quot;" newline="True"/>
+            <output expression="name2 &amp; &quot; is &quot; &amp; age2 &amp; &quot; years old&quot;" newline="True"/>
+            <output expression="name3 &amp; &quot; is &quot; &amp; age3 &amp; &quot; years old&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

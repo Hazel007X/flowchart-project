@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="&#3621;&#3634;&#3618;&#3648;&#3595;&#3655;&#3609;&#3607;&#3637;&#3656;3"/>
+        <attribute name="authors" value="LENOVO"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2568-10-22 07:31:34 PM"/>
+        <attribute name="created" value="TEVOT1ZPO0RFU0tUT1AtQ0RLUDVIMzsyNTY4LTEwLTIyOzA3OjI2OjUyIFBNOzI4MDg="/>
+        <attribute name="edited" value="TEVOT1ZPO0RFU0tUT1AtQ0RLUDVIMzsyNTY4LTEwLTIyOzA3OjMxOjM0IFBNOzE7MjkxMg=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="c, f, k, r" type="Real" array="False" size=""/>
+            <output expression="&quot;Input Celsius&quot;" newline="True"/>
+            <input variable="c"/>
+            <assign variable="f" expression="(c * 9 / 5) + 32"/>
+            <assign variable="k" expression="c + 273.15"/>
+            <assign variable="r" expression="c * 4 / 5"/>
+            <output expression="&quot;f = &quot; &amp; f" newline="True"/>
+            <output expression="&quot;k = &quot; &amp; k" newline="True"/>
+            <output expression="&quot;r = &quot; &amp; r" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
